@@ -75,7 +75,7 @@ struct ContentView: View {
                                 isPresentingAdd = false
                             }
                         }
-                        ToolbarItem(placement: .topBarLeading) {
+                        ToolbarItem(placement: .topBarTrailing) {
                             Button("Сохранить") {
                                
                             }
@@ -133,10 +133,12 @@ struct NoteDetailView: View {
                             .padding()
                     }
                 }
+                .padding()
             }
         }
         .navigationTitle(isEditing ? "Редактирование" : "Заметка")
         .navigationBarTitleDisplayMode(.inline)
+        .navigationBarBackButtonHidden(isEditing)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 if isEditing {
