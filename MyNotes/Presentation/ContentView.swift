@@ -7,12 +7,6 @@
 
 import SwiftUI
 
-struct Note: Identifiable, Hashable {
-    let id: String = UUID().uuidString
-    var title: String
-    var body: String
-}
-
 struct ContentView: View {
     @State private var path = NavigationPath()
     @State private var notes: [Note] = [
@@ -20,7 +14,7 @@ struct ContentView: View {
         Note(title: "Идея", body: "Сделать приложение для заметок"),
         Note(title: "Звонок", body: "Позвонить врачу в 15:00")
     ]
-    
+     
     @State private var isPresentingAdd = false
     @State private var draftTitle: String = ""
     @State private var draftBody: String = ""
