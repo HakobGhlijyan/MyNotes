@@ -8,7 +8,7 @@
 import Foundation
 
 protocol UpdateNoteUseCase {
-    func execute(noteID: String)
+    func execute(noteID: String, note: Note)
 }
 
 final class UpdateNoteUseCaseImpl: UpdateNoteUseCase {
@@ -18,7 +18,7 @@ final class UpdateNoteUseCaseImpl: UpdateNoteUseCase {
         self.repository = repository
     }
     
-    func execute(noteID: String) {
-        repository.updateNote(noteID: noteID)
+    func execute(noteID: String, note: Note) {
+        repository.updateNote(noteID: noteID, note: note)
     }
 }

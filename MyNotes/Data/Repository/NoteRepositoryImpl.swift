@@ -26,7 +26,7 @@ final class NoteRepositoryImpl: CreateNoteRepo, DeleteNoteRepo, FetchNoteRepo, U
         dataSource.fetchNotes()
     }
     
-    func updateNote(noteID: String) {
-        dataSource.updateNote(noteID)
+    func updateNote(noteID: String, note: Note) {
+        dataSource.updateNote(noteID, note: note)
     }
 }

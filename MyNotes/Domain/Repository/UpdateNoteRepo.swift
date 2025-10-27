@@ -8,5 +8,5 @@
 import Foundation
 
 protocol UpdateNoteRepo {
-    func updateNote(noteID: String)
+    func updateNote(noteID: String, note: Note)
 }

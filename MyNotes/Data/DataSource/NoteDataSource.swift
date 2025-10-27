@@ -10,6 +10,6 @@ import Foundation
 protocol NoteDataSource {
     func createNote(note: Note)
     func fetchNotes() -> [Note]
-    func updateNote(_ noteID: String)
+    func updateNote(_ noteID: String, note: Note)
     func deleteNote(_ noteID: String)
 }

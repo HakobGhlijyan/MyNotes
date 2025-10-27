@@ -11,9 +11,7 @@ import SwiftUI
 struct MyNotesApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView()
         }
     }
 }
-
-//46.34
